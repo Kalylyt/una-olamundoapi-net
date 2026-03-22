@@ -1,0 +1,6 @@
+@OlaMundoApi_HostAddress = http://localhost:5145
+
+GET {{OlaMundoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
